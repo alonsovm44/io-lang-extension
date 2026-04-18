@@ -1,0 +1,40 @@
+{
+    "$schema": "https://raw.githubusercontent.com/martinring/tmlanguage/master/tmlanguage.json",
+    "name": "IO",
+    "scopeName": "source.io",
+    "patterns": [
+        { "include": "#comments" },
+        { "include": "#strings" },
+        { "include": "#keywords" },
+        { "include": "#io-operations" },
+        { "include": "#math" },
+        { "include": "#numbers" }
+    ],
+    "repository": {
+        "comments": {
+            "match": "#.*$",
+            "name": "comment.line.number-sign.io"
+        },
+        "strings": {
+            "begin": "\"",
+            "end": "\"",
+            "name": "string.quoted.double.io"
+        },
+        "keywords": {
+            "match": "\\b(if|else|while|do)\\b",
+            "name": "keyword.control.io"
+        },
+        "io-operations": {
+            "match": "\\b(ask|put|paste|arg)\\b",
+            "name": "keyword.operator.io"
+        },
+        "math": {
+            "match": "\\b(list|at|set|=|==|\\+|-|\\*|/|%|<|>)\\b",
+            "name": "keyword.operator.math.io"
+        },
+        "numbers": {
+            "match": "\\b([0-9]+(\\.[0-9]+)?)\\b",
+            "name": "constant.numeric.io"
+        }
+    }
+}

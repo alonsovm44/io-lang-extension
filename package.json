@@ -1,0 +1,25 @@
+{
+  "name": "io",
+  "displayName": "io",
+  "description": "a minimalist programming language for the modern age",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.116.0"
+  },
+  "categories": [
+    "Programming Languages"
+  ],
+  "contributes": {
+    "languages": [{
+      "id": "io",
+      "aliases": ["io", "io"],
+      "extensions": [".io"],
+      "configuration": "./language-configuration.json"
+    }],
+    "grammars": [{
+      "language": "io",
+      "scopeName": "",
+      "path": "./syntaxes/io.tmLanguage.json"
+    }]
+  }
+}
